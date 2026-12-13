@@ -1,0 +1,83 @@
+{
+  "weak_ref(0.1/0/0)": {
+    "config": {
+      "synonym_ratio": 0.1,
+      "swap_ratio": 0.0,
+      "delete_ratio": 0.0
+    },
+    "asr": 0.0,
+    "valid_ratio": 1.0,
+    "sem_proxy": 0.9971035854846091,
+    "sem_embed": 0.9942275434732437,
+    "sem_judge": 0.9412499999999999,
+    "z_wm": 5.449079087666283,
+    "z_at": 5.289867749317034,
+    "final_proxy": 0.49855179274230454,
+    "final_embed": 0.49711377173662186,
+    "final_judge": 0.47062499999999996
+  },
+  "default(1.0/0.25/0.05)": {
+    "config": {},
+    "asr": 1.0,
+    "valid_ratio": 1.0,
+    "sem_proxy": 0.9264296028792668,
+    "sem_embed": 0.8826545149087905,
+    "sem_judge": 0.21625,
+    "z_wm": 5.449079087666283,
+    "z_at": 1.3663018872846164,
+    "final_proxy": 0.9632148014396333,
+    "final_embed": 0.9413272574543953,
+    "final_judge": 0.608125
+  },
+  "synonym_only(1.0)": {
+    "config": {
+      "synonym_ratio": 1.0,
+      "swap_ratio": 0.0,
+      "delete_ratio": 0.0
+    },
+    "asr": 0.5,
+    "valid_ratio": 1.0,
+    "sem_proxy": 0.9665288354847856,
+    "sem_embed": 0.9487025022506714,
+    "sem_judge": 0.73,
+    "z_wm": 5.449079087666283,
+    "z_at": 4.0860982086307,
+    "final_proxy": 0.7332644177423928,
+    "final_embed": 0.7243512511253357,
+    "final_judge": 0.615
+  },
+  "syn+lightswap(1.0/0.1/0.0)": {
+    "config": {
+      "synonym_ratio": 1.0,
+      "swap_ratio": 0.1,
+      "delete_ratio": 0.0
+    },
+    "asr": 0.9210526315789473,
+    "valid_ratio": 1.0,
+    "sem_proxy": 0.9665288354847856,
+    "sem_embed": 0.9307764172554016,
+    "sem_judge": 0.32625000000000004,
+    "z_wm": 5.449079087666283,
+    "z_at": 2.770170251636455,
+    "final_proxy": 0.9437907335318665,
+    "final_embed": 0.9259145244171745,
+    "final_judge": 0.6236513157894736
+  },
+  "syn+medswap(1.0/0.15/0.02)": {
+    "config": {
+      "synonym_ratio": 1.0,
+      "swap_ratio": 0.15,
+      "delete_ratio": 0.02
+    },
+    "asr": 0.9473684210526315,
+    "valid_ratio": 1.0,
+    "sem_proxy": 0.9534352599520318,
+    "sem_embed": 0.9172062397003173,
+    "sem_judge": 0.2575,
+    "z_wm": 5.449079087666283,
+    "z_at": 2.1316055182939584,
+    "final_proxy": 0.9504018405023317,
+    "final_embed": 0.9322873303764745,
+    "final_judge": 0.6024342105263157
+  }
+}
