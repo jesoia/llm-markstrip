@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.env
+.ark_tmp.env
+results/llm_cache/
+results/run_full.log
+results/v2_4090/run_4090.log
